@@ -1,0 +1,6 @@
+{
+  "name": "CellGuide",
+  "description": "单细胞多组学分析助手：单细胞参考指南及内置上下文AI问答机器人",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
